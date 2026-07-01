@@ -11,3 +11,6 @@ Thumbs.db
 # Gemini IDE environment & log files
 .system_generated/
 *.log
+
+# Local Netlify folder
+.netlify
