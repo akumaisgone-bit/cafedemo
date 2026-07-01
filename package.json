@@ -5,11 +5,14 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "seed": "node data/seed.js"
+    "seed": "node data/seed.js",
+    "build": "node src/migrate.js"
   },
   "dependencies": {
+    "body-parser": "^1.20.2",
     "express": "^4.19.2",
-    "body-parser": "^1.20.2"
+    "pg": "^8.22.0",
+    "serverless-http": "^4.0.0"
   },
   "keywords": [],
   "author": "",
