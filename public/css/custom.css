@@ -1,0 +1,104 @@
+/* Custom styling for Clap Cafe */
+
+/* Sketchy hand-drawn border styles */
+.sketch-border, .sketchy-border {
+  border: 1.5px solid #d4c3be; /* outline-variant */
+  border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+}
+
+/* Alternative sketchy border for variance */
+.sketch-border-alt {
+  border: 1.5px solid #d4c3be;
+  border-radius: 15px 225px 15px 255px/255px 15px 225px 15px;
+}
+
+/* Sketchy underline using hand-drawn SVG background */
+.sketch-underline {
+  position: relative;
+  display: inline-block;
+}
+
+.sketch-underline::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 100%;
+  height: 8px;
+  background: url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 10" xmlns="http://www.w3.org/2000/svg"><path d="M0 5 Q 25 1 50 6 T 100 4" fill="none" stroke="%23ffdbd0" stroke-width="3" stroke-linecap="round"/></svg>') no-repeat center/cover;
+}
+
+/* Glow/Bloom shadow for premium card components */
+.bloom-shadow, .shadow-bloom {
+  box-shadow: 0 20px 50px rgba(93, 64, 55, 0.08);
+}
+
+.bloom-shadow-sm, .shadow-bloom-sm {
+  box-shadow: 0 10px 30px rgba(93, 64, 55, 0.06);
+}
+
+/* Fade-in-up animations */
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s cubic-bezier(0.34, 1.56, 0.64, 1), transform 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.fade-in-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Floating animation */
+.float-in {
+  animation: floatIn 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  opacity: 0;
+  transform: translateY(15px);
+}
+
+@keyframes floatIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Breathing animation for call-to-actions */
+.breathe {
+  animation: breathe 4s ease-in-out infinite;
+}
+
+@keyframes breathe {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.015);
+  }
+}
+
+/* Active navigation item indicator */
+.nav-active {
+  color: #55210f !important; /* tertiary */
+  font-weight: 700;
+  border-bottom: 2px solid rgba(85, 33, 15, 0.4);
+}
+
+/* Custom scrollbars for a premium touch */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fbf9f5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4c3be;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #827470;
+}
